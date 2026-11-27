@@ -1,0 +1,10 @@
+runway
+build/
+*.o
+*.trace.csv
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
