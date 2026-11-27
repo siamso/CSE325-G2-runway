@@ -216,3 +216,4 @@ void plane_run(int id, int cls)
         send_msg(MSG_DONE, id);
     add_finish(done, local_semops);
 }
+  
