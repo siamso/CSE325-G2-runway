@@ -1,0 +1,4 @@
+mode,sync_code_loc,monitor_library_loc,total_loc
+sem_fifo,16,0,16
+sem,40,0,40
+monitor,38,51,89

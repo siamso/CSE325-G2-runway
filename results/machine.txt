@@ -1,0 +1,11 @@
+date: Sat Nov 28 00:39:50 +06 2026
+CPU(s):                                  8
+Model name:                              AMD Ryzen 7 PRO 2700U w/ Radeon Vega Mobile Gfx
+nproc: 8
+               total        used        free      shared  buff/cache   available
+Mem:           7.2Gi       488Mi       6.8Gi       4.1Mi       123Mi       6.8Gi
+kernel: 6.18.58.1-microsoft-standard-WSL2
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+WSL2: yes
+runs per configuration: 5
